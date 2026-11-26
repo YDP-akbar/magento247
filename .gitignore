@@ -1,0 +1,41 @@
+# Magento generated files
+/generated/
+/var/cache/
+/var/page_cache/
+/var/session/
+/var/tmp/
+/var/log/
+/var/report/
+/var/backups/
+/var/view_preprocessed/
+
+# Composer dependencies
+/vendor/
+
+# Large backup/archive files
+/composer.zip
+
+# Large archive files
+*.zip
+
+# Environment configuration
+/app/etc/env.php
+
+# Media files
+/pub/media/
+
+# Generated static files
+/pub/static/*
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
